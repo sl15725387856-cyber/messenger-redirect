@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=https://business.facebook.com/latest/inbox/all/?global_scope_id=677281975471475&business_id=677281975471475&page_id=677266178806388&asset_id=677266178806388&redirect_session_id=10747d5e-a392-4de6-8f82-925717b0ca19">
+  <title>正在跳转中…</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f9f9f9;
+      font-family: Arial, sans-serif;
+      color: #333;
+    }
+    .msg {
+      text-align: center;
+    }
+    a {
+      color: #0078FF;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="msg">
+    <p>正在跳转到客服，请稍候…</p >
+    <p>如未自动跳转，请<a href="https://business.facebook.com/latest/inbox/all/?global_scope_id=677281975471475&business_id=677281975471475&page_id=677266178806388&asset_id=677266178806388&redirect_session_id=10747d5e-a392-4de6-8f82-925717b0ca19 ">点此进入点此进入Messenger</a ></p >
+  </div>
+</body>
+</html>
